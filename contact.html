@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форми HTML і позиціонування</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="sticky-menu">
+    <a href="index.html">← На головну</a>
+    <a href="#register">Реєстрація</a>
+    <a href="#login">Вхід</a>
+    <a href="#feedback">Зворотний зв'язок</a>
+</nav>
+
+<div class="page-container">
+    <h1>Форми HTML і позиціонування</h1>
+    <p class="subtitle">Лабораторна робота №1. Виконавець: Рогачов В. В., група TR-52</p>
+
+    <div class="top-layout clearfix">
+
+        <div class="float-box">
+            <img src="images/car.png" alt="Nissan Skyline" class="img-float-left">
+            <p>
+                Приєднуйся до вуличних перегонів Маямі! Вводь свої дані для участі у заїздах.
+                Ми перевіряємо технічні характеристики авто та досвід водіння.
+            </p>
+            <img src="images/car2.png" alt="Mitsubishi Eclipse" class="img-float-right">
+            <p>
+                Всі учасники проходять модерацію від Теджа Паркера. Перевіряй правильність
+                вказаного номера телефону та електронної пошти.
+            </p>
+            <div class="no-float-container">
+                <img src="images/car3.png" alt="Miami Race" class="img-no-float">
+            </div>
+        </div>
+
+        <div class="overlapping-box">
+            <div class="card card-1">
+                <img src="images/povtor.png" alt="Repeated Photo">
+            </div>
+            <div class="card card-2">
+                <img src="images/povtor.png" alt="Repeated Photo">
+            </div>
+            <div class="card card-3">
+                <img src="images/povtor.png" alt="Repeated Photo">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="form-tabs">
+        <a href="#register" class="tab-btn">Форма реєстрації</a>
+        <a href="#login" class="tab-btn">Форма входу</a>
+        <a href="#feedback" class="tab-btn">Форма зворотного зв'язку</a>
+    </div>
+
+    <section id="register" class="form-section register-section">
+        <h2>Форма реєстрації гонщика</h2>
+        <form action="#" method="POST" class="form-grid">
+
+            <div class="form-left">
+                <div class="avatar-placeholder">
+                    <img src="images/avatar.png" alt="Avatar">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-name">Ім'я</label>
+                    <input type="text" id="reg-name" name="firstname" placeholder="Браєн" required minlength="2">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-surname">Прізвище</label>
+                    <input type="text" id="reg-surname" name="lastname" placeholder="О'Коннер" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Стать</label>
+                    <div class="radio-group">
+                        <input type="radio" id="male" name="gender" value="male" checked>
+                        <label for="male">Чоловіча</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Жіноча</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-age">Вік</label>
+                    <input type="number" id="reg-age" name="age" value="25" min="18" max="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-dob">Дата народження</label>
+                    <input type="date" id="reg-dob" name="dob">
+                </div>
+            </div>
+
+            <div class="form-right">
+                <div class="form-group">
+                    <label for="country">Країна проживання</label>
+                    <select id="country" name="country">
+                        <option value="">Оберіть країну проживання</option>
+                        <option value="usa" selected>США (Маямі)</option>
+                        <option value="ua">Україна</option>
+                        <option value="jp">Японія</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Номер телефону</label>
+                    <input type="tel" id="phone" name="phone" value="+38(0XX)XXX-XX-XX" pattern="[\+0-9\(\)\-]+">
+                </div>
+
+                <div class="form-group">
+                    <label for="social">Профіль / Соцмережа</label>
+                    <input type="url" id="social" name="social" placeholder="https://instagram.com/racer">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-email">Електронна пошта</label>
+                    <input type="email" id="reg-email" name="email" placeholder="brian@fast.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-pass">Пароль</label>
+                    <input type="password" id="reg-pass" name="password" placeholder="Пароль" minlength="6" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Чи згодні Ви з умовами?</label>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">Зареєструватися</button>
+                    <button type="reset" class="btn btn-reset">Відміна</button>
+                </div>
+            </div>
+
+        </form>
+    </section>
+
+    <section id="login" class="form-section login-section">
+        <h2>Форма входу:</h2>
+        <form action="#" method="POST" class="center-form">
+            <div class="form-group">
+                <input type="text" name="login" placeholder="Логін гонщика" required>
+            </div>
+            <div class="form-group">
+                <input type="password" name="password" placeholder="Пароль" required>
+            </div>
+            <button type="submit" class="btn btn-login">Вхід</button>
+        </form>
+    </section>
+
+    <section id="feedback" class="form-section feedback-section">
+        <h2>Форма зворотного зв'язку з гаражем Теджа:</h2>
+        <form action="#" method="POST" class="feedback-grid">
+            <div class="fb-left">
+                <div class="form-group">
+                    <input type="text" name="fb_name" placeholder="Ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="fb_email" placeholder="Ел. пошта" required>
+                </div>
+                <div class="form-group">
+                    <select name="fb_subject">
+                        <option value="">Тема звернення</option>
+                        <option value="tuning">Тюнінг та закис азоту</option>
+                        <option value="race">Організація гонок</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-send">Відправити</button>
+            </div>
+            <div class="fb-right">
+                <textarea name="fb_message" placeholder="Опишіть характеристики вашого авто..." rows="6"></textarea>
+            </div>
+        </form>
+    </section>
+
+    <div class="social-links-block">
+        <span>Посилання на соц.мережі</span>
+        <div class="social-icons">
+            <a href="https://instagram.com" target="_blank" class="icon-circle" title="Instagram"></a>
+            <a href="https://youtube.com" target="_blank" class="icon-circle" title="YouTube"></a>
+            <a href="https://telegram.org" target="_blank" class="icon-circle" title="Telegram"></a>
+            <a href="https://facebook.com" target="_blank" class="icon-circle" title="Facebook"></a>
+        </div>
+    </div>
+
+</div>
+
+<a href="#" class="fixed-to-top" title="Нагору">↑</a>
+
+</body>
+</html>
